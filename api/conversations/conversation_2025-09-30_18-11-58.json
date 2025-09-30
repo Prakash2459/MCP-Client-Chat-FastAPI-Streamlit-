@@ -1,0 +1,20 @@
+[
+  {
+    "role": "user",
+    "content": [
+      {
+        "type": "text",
+        "text": "search for 'LangChain' in LangChain documentation"
+      }
+    ]
+  },
+  {
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{ \"tool\": \"get_docs\", \"arguments\": { \"query\": \"LangChain\", \"library\": \"langchain\" } }"
+      }
+    ]
+  }
+]

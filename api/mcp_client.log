@@ -1,0 +1,317 @@
+2025-09-30 15:28:21,011 - MCPClient - ERROR - Error connecting to MCP server: Connection closed
+2025-09-30 15:28:21,013 - MCPClient - INFO - Disconnected from MCP server
+2025-09-30 15:31:14,079 - MCPClient - ERROR - Error connecting to MCP server: Connection closed
+2025-09-30 15:31:14,082 - MCPClient - INFO - Disconnected from MCP server
+2025-09-30 15:34:29,403 - MCPClient - ERROR - Error connecting to MCP server: Connection closed
+2025-09-30 15:34:29,406 - MCPClient - INFO - Disconnected from MCP server
+2025-09-30 15:39:50,699 - MCPClient - INFO - Disconnected from MCP server
+2025-09-30 15:40:45,777 - MCPClient - INFO - Connected to MCP server
+2025-09-30 15:40:45,787 - MCPClient - INFO - Available tools: ['get_docs']
+2025-09-30 15:44:51,294 - MCPClient - INFO - Processing query: how do i connect langchain and chromadb?
+2025-09-30 15:44:51,297 - MCPClient - INFO - Calling OpenAI LLM
+2025-09-30 15:44:51,298 - MCPClient - ERROR - Error calling OpenAI LLM: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2025-09-30 15:44:51,299 - MCPClient - ERROR - Error processing query: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2025-09-30 15:46:23,020 - MCPClient - INFO - Processing query: how do i connect langchain and chromadb?
+2025-09-30 15:46:23,021 - MCPClient - INFO - Calling OpenAI LLM
+2025-09-30 15:46:23,021 - MCPClient - ERROR - Error calling OpenAI LLM: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2025-09-30 15:46:23,022 - MCPClient - ERROR - Error processing query: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2025-09-30 15:55:43,954 - MCPClient - INFO - Disconnected from MCP server
+2025-09-30 15:55:53,300 - MCPClient - INFO - Connected to MCP server
+2025-09-30 15:55:53,313 - MCPClient - INFO - Available tools: ['get_docs']
+2025-09-30 15:55:55,740 - MCPClient - INFO - Processing query: how do i connect langchain and chromadb?
+2025-09-30 15:55:55,741 - MCPClient - INFO - Calling OpenAI LLM
+2025-09-30 15:56:00,529 - MCPClient - ERROR - Error calling OpenAI LLM: Error code: 400 - {'error': {'message': "Missing required parameter: 'tools[0].type'.", 'type': 'invalid_request_error', 'param': 'tools[0].type', 'code': 'missing_required_parameter'}}
+2025-09-30 15:56:00,529 - MCPClient - ERROR - Error processing query: Error code: 400 - {'error': {'message': "Missing required parameter: 'tools[0].type'.", 'type': 'invalid_request_error', 'param': 'tools[0].type', 'code': 'missing_required_parameter'}}
+2025-09-30 15:56:23,135 - MCPClient - INFO - Disconnected from MCP server
+2025-09-30 15:57:11,928 - MCPClient - INFO - Connected to MCP server
+2025-09-30 15:57:11,936 - MCPClient - INFO - Available tools: ['get_docs']
+2025-09-30 15:57:14,545 - MCPClient - INFO - Processing query: how do i connect langchain and chromadb?
+2025-09-30 15:57:14,545 - MCPClient - INFO - Calling OpenAI LLM
+2025-09-30 15:57:15,949 - MCPClient - ERROR - Error calling OpenAI LLM: Error code: 400 - {'error': {'message': "Missing required parameter: 'tools[0].function'.", 'type': 'invalid_request_error', 'param': 'tools[0].function', 'code': 'missing_required_parameter'}}
+2025-09-30 15:57:15,949 - MCPClient - ERROR - Error processing query: Error code: 400 - {'error': {'message': "Missing required parameter: 'tools[0].function'.", 'type': 'invalid_request_error', 'param': 'tools[0].function', 'code': 'missing_required_parameter'}}
+2025-09-30 15:57:27,032 - MCPClient - INFO - Disconnected from MCP server
+2025-09-30 15:58:43,341 - MCPClient - INFO - Connected to MCP server
+2025-09-30 15:58:43,349 - MCPClient - ERROR - Error connecting to MCP server: 'name'
+2025-09-30 15:58:43,481 - MCPClient - INFO - Disconnected from MCP server
+2025-09-30 15:58:56,041 - MCPClient - INFO - Connected to MCP server
+2025-09-30 15:58:56,051 - MCPClient - ERROR - Error connecting to MCP server: 'name'
+2025-09-30 15:58:56,170 - MCPClient - INFO - Disconnected from MCP server
+2025-09-30 15:59:36,953 - MCPClient - INFO - Connected to MCP server
+2025-09-30 15:59:36,962 - MCPClient - INFO - Available tools: ['get_docs']
+2025-09-30 15:59:47,501 - MCPClient - INFO - Processing query: how do i connect langchain and chromadb?
+2025-09-30 15:59:47,501 - MCPClient - INFO - Calling OpenAI LLM
+2025-09-30 15:59:50,144 - MCPClient - ERROR - Error processing query: 'NoneType' object is not subscriptable
+2025-09-30 16:00:02,137 - MCPClient - INFO - Disconnected from MCP server
+2025-09-30 16:01:56,171 - MCPClient - INFO - Connected to MCP server
+2025-09-30 16:01:56,180 - MCPClient - INFO - Available tools: ['get_docs']
+2025-09-30 16:02:01,760 - MCPClient - INFO - Processing query: how do i connect langchain and chromadb?
+2025-09-30 16:02:01,761 - MCPClient - INFO - Calling OpenAI LLM
+2025-09-30 16:02:03,073 - MCPClient - ERROR - Error processing query: 'NoneType' object is not subscriptable
+2025-09-30 16:02:11,690 - MCPClient - INFO - Processing query: how do i connect langchain and chromadb?
+2025-09-30 16:02:11,691 - MCPClient - INFO - Calling OpenAI LLM
+2025-09-30 16:02:12,545 - MCPClient - ERROR - Error processing query: 'NoneType' object is not subscriptable
+2025-09-30 16:03:10,594 - MCPClient - INFO - Disconnected from MCP server
+2025-09-30 16:04:06,326 - MCPClient - INFO - Connected to MCP server
+2025-09-30 16:04:06,336 - MCPClient - INFO - Available tools: ['get_docs']
+2025-09-30 16:05:11,756 - MCPClient - INFO - Processing query: how do i connect langchain and chromadb?
+2025-09-30 16:05:11,756 - MCPClient - INFO - Calling LM Studio LLM
+2025-09-30 16:05:17,114 - MCPClient - ERROR - Error calling LM Studio LLM: 
+2025-09-30 16:05:17,114 - MCPClient - ERROR - Error processing query: 
+2025-09-30 16:06:38,119 - MCPClient - INFO - Disconnected from MCP server
+2025-09-30 16:06:49,483 - MCPClient - INFO - Connected to MCP server
+2025-09-30 16:06:49,492 - MCPClient - INFO - Available tools: ['get_docs']
+2025-09-30 16:06:53,696 - MCPClient - INFO - Processing query: how do i connect langchain and chromadb?
+2025-09-30 16:06:53,696 - MCPClient - INFO - Calling LM Studio LLM
+2025-09-30 16:06:59,052 - MCPClient - ERROR - Error calling LM Studio LLM: 
+2025-09-30 16:06:59,052 - MCPClient - ERROR - Error processing query: 
+2025-09-30 16:09:37,120 - MCPClient - INFO - Disconnected from MCP server
+2025-09-30 16:09:49,420 - MCPClient - INFO - Connected to MCP server
+2025-09-30 16:09:49,430 - MCPClient - INFO - Available tools: ['get_docs']
+2025-09-30 16:09:53,080 - MCPClient - INFO - Processing query: how do i connect langchain and chromadb?
+2025-09-30 16:09:53,080 - MCPClient - INFO - Calling LM Studio LLM
+2025-09-30 16:09:58,437 - MCPClient - ERROR - Error calling LM Studio LLM: 
+2025-09-30 16:09:58,438 - MCPClient - ERROR - Error processing query: 
+2025-09-30 16:10:40,493 - MCPClient - INFO - Disconnected from MCP server
+2025-09-30 16:11:43,993 - MCPClient - INFO - Connected to MCP server
+2025-09-30 16:11:44,002 - MCPClient - INFO - Available tools: ['get_docs']
+2025-09-30 16:11:46,528 - MCPClient - INFO - Processing query: how do i connect langchain and chromadb?
+2025-09-30 16:11:46,528 - MCPClient - INFO - Calling LM Studio LLM
+2025-09-30 16:11:59,305 - MCPClient - ERROR - Error processing query: 'dict' object has no attribute 'content'
+2025-09-30 16:13:56,300 - MCPClient - INFO - Disconnected from MCP server
+2025-09-30 16:14:25,415 - MCPClient - INFO - Connected to MCP server
+2025-09-30 16:14:25,424 - MCPClient - INFO - Available tools: ['get_docs']
+2025-09-30 16:14:27,533 - MCPClient - INFO - Processing query: how do i connect langchain and chromadb?
+2025-09-30 16:14:27,534 - MCPClient - INFO - Calling LM Studio LLM
+2025-09-30 16:17:21,955 - MCPClient - INFO - Disconnected from MCP server
+2025-09-30 16:17:26,974 - MCPClient - INFO - Connected to MCP server
+2025-09-30 16:17:26,982 - MCPClient - INFO - Available tools: ['get_docs']
+2025-09-30 16:17:30,273 - MCPClient - INFO - Processing query: how do i connect langchain and chromadb?
+2025-09-30 16:17:30,274 - MCPClient - INFO - Calling LM Studio LLM
+2025-09-30 16:19:14,122 - MCPClient - INFO - Processing query: how do i connect langchain and chromadb?
+2025-09-30 16:19:14,122 - MCPClient - INFO - Calling LM Studio LLM
+2025-09-30 16:22:33,864 - MCPClient - INFO - Processing query: can you check langchain recent documentation and tell me whats new
+2025-09-30 16:22:33,864 - MCPClient - INFO - Calling LM Studio LLM
+2025-09-30 16:24:08,347 - MCPClient - INFO - Processing query: do you have tools to check the langchain documentation?
+2025-09-30 16:24:08,347 - MCPClient - INFO - Calling LM Studio LLM
+2025-09-30 16:27:27,364 - MCPClient - INFO - Disconnected from MCP server
+2025-09-30 16:27:31,978 - MCPClient - INFO - Connected to MCP server
+2025-09-30 16:27:31,996 - MCPClient - INFO - Available tools: ['get_docs']
+2025-09-30 16:27:39,855 - MCPClient - INFO - Processing query: do you have tools to check the langchain documentation?
+2025-09-30 16:27:39,856 - MCPClient - INFO - Calling LM Studio LLM
+2025-09-30 16:35:23,828 - MCPClient - INFO - Disconnected from MCP server
+2025-09-30 16:35:28,624 - MCPClient - INFO - Connected to MCP server
+2025-09-30 16:35:28,632 - MCPClient - INFO - Available tools: ['get_docs']
+2025-09-30 16:35:33,856 - MCPClient - INFO - Processing query: do you have tools to check the langchain documentation?
+2025-09-30 16:35:33,856 - MCPClient - INFO - Calling LM Studio LLM
+2025-09-30 16:37:18,756 - MCPClient - INFO - Processing query: can you check langchain recent documentation and tell me whats new
+2025-09-30 16:37:18,757 - MCPClient - INFO - Calling LM Studio LLM
+2025-09-30 16:40:22,065 - MCPClient - INFO - Disconnected from MCP server
+2025-09-30 16:40:26,398 - MCPClient - INFO - Connected to MCP server
+2025-09-30 16:40:26,408 - MCPClient - INFO - Available tools: ['get_docs']
+2025-09-30 16:40:42,499 - MCPClient - INFO - Processing query: do you have tools to check the langchain documentation?
+2025-09-30 16:40:42,499 - MCPClient - INFO - Calling LM Studio LLM
+2025-09-30 16:42:05,024 - MCPClient - INFO - Processing query: search for 'LLMChain' in LangChain documentation
+2025-09-30 16:42:05,025 - MCPClient - INFO - Calling LM Studio LLM
+2025-09-30 16:43:26,355 - MCPClient - INFO - Processing query: search for 'LLMChain' in LangChain documentation
+2025-09-30 16:43:26,356 - MCPClient - INFO - Calling LM Studio LLM
+2025-09-30 16:46:50,799 - MCPClient - INFO - Disconnected from MCP server
+2025-09-30 16:46:55,027 - MCPClient - INFO - Connected to MCP server
+2025-09-30 16:46:55,037 - MCPClient - INFO - Available tools: ['get_docs']
+2025-09-30 16:47:13,442 - MCPClient - INFO - Processing query: search for 'LLMChain' in LangChain documentation
+2025-09-30 16:47:13,443 - MCPClient - INFO - Calling LM Studio LLM
+2025-09-30 16:47:17,744 - MCPClient - INFO - LLM requested tool: get_docs with args {'query': 'LLMChain', 'library': 'langchain'}
+2025-09-30 16:47:19,722 - MCPClient - INFO - Calling LM Studio LLM
+2025-09-30 16:47:19,733 - MCPClient - ERROR - Error calling LM Studio LLM: Object of type TextContent is not JSON serializable
+2025-09-30 16:47:19,733 - MCPClient - ERROR - Error processing query: Object of type TextContent is not JSON serializable
+2025-09-30 16:49:41,018 - MCPClient - INFO - Disconnected from MCP server
+2025-09-30 16:50:21,059 - MCPClient - INFO - Connected to MCP server
+2025-09-30 16:50:21,068 - MCPClient - INFO - Available tools: ['get_docs']
+2025-09-30 16:50:34,953 - MCPClient - INFO - Processing query: search for 'LLMChain' in LangChain documentation
+2025-09-30 16:50:34,953 - MCPClient - INFO - Calling LM Studio LLM
+2025-09-30 16:50:39,084 - MCPClient - INFO - LLM requested tool: get_docs with args {'query': 'LLMChain', 'library': 'langchain'}
+2025-09-30 16:50:40,958 - MCPClient - INFO - Calling LM Studio LLM
+2025-09-30 16:50:40,971 - MCPClient - ERROR - Error calling LM Studio LLM: Object of type TextContent is not JSON serializable
+2025-09-30 16:51:55,756 - MCPClient - INFO - Disconnected from MCP server
+2025-09-30 16:52:41,531 - MCPClient - INFO - Connected to MCP server
+2025-09-30 16:52:41,541 - MCPClient - INFO - Available tools: ['get_docs']
+2025-09-30 16:52:49,515 - MCPClient - INFO - Processing query: search for 'LLMChain' in LangChain documentation
+2025-09-30 16:52:49,516 - MCPClient - INFO - Calling LM Studio LLM
+2025-09-30 16:52:53,738 - MCPClient - INFO - LLM requested tool: get_docs with args {'query': 'LLMChain', 'library': 'langchain'}
+2025-09-30 16:52:55,675 - MCPClient - INFO - Calling LM Studio LLM
+2025-09-30 16:52:55,999 - MCPClient - ERROR - LM Studio error: 400 - {"error":"Invalid 'content': 'content' array must only contain objects."}
+2025-09-30 16:52:55,999 - MCPClient - ERROR - Error calling LM Studio LLM: LM Studio error: 400
+2025-09-30 16:54:25,178 - MCPClient - INFO - Disconnected from MCP server
+2025-09-30 16:54:29,638 - MCPClient - INFO - Connected to MCP server
+2025-09-30 16:54:29,648 - MCPClient - INFO - Available tools: ['get_docs']
+2025-09-30 16:54:36,244 - MCPClient - INFO - Processing query: search for 'LLMChain' in LangChain documentation
+2025-09-30 16:54:36,244 - MCPClient - INFO - Calling LM Studio LLM
+2025-09-30 16:54:41,254 - MCPClient - INFO - LLM requested tool: get_docs with args {'query': 'LLMChain', 'library': 'langchain'}
+2025-09-30 16:54:43,162 - MCPClient - INFO - Calling LM Studio LLM
+2025-09-30 16:54:51,881 - MCPClient - INFO - LLM requested tool: get_docs with args {'query': 'LLMChain', 'library': 'langchain'}
+2025-09-30 16:54:53,387 - MCPClient - INFO - Calling LM Studio LLM
+2025-09-30 16:55:01,619 - MCPClient - INFO - LLM requested tool: get_docs with args {'query': 'LLMChain', 'library': 'langchain'}
+2025-09-30 16:55:03,119 - MCPClient - INFO - Calling LM Studio LLM
+2025-09-30 16:55:12,156 - MCPClient - INFO - LLM requested tool: get_docs with args {'query': 'LLMChain', 'library': 'langchain'}
+2025-09-30 16:55:13,247 - MCPClient - INFO - Calling LM Studio LLM
+2025-09-30 16:55:21,010 - MCPClient - INFO - LLM requested tool: get_docs with args {'query': 'LLMChain', 'library': 'langchain'}
+2025-09-30 16:55:23,409 - MCPClient - INFO - Calling LM Studio LLM
+2025-09-30 16:55:29,207 - MCPClient - INFO - Disconnected from MCP server
+2025-09-30 16:58:45,531 - MCPClient - INFO - Connected to MCP server
+2025-09-30 16:58:45,541 - MCPClient - INFO - Available tools: ['get_docs']
+2025-09-30 16:59:02,329 - MCPClient - INFO - Processing query: search for 'LLMChain' in LangChain documentation
+2025-09-30 16:59:02,330 - MCPClient - INFO - Calling LM Studio LLM
+2025-09-30 16:59:06,462 - MCPClient - INFO - LLM requested tool: get_docs with args {'query': 'LLMChain', 'library': 'langchain'}
+2025-09-30 16:59:08,564 - MCPClient - INFO - Calling LM Studio LLM
+2025-09-30 16:59:16,563 - MCPClient - INFO - LLM requested tool: get_docs with args {'query': 'LLMChain', 'library': 'langchain'}
+2025-09-30 16:59:17,956 - MCPClient - INFO - Calling LM Studio LLM
+2025-09-30 16:59:24,604 - MCPClient - INFO - LLM requested tool: get_docs with args {'query': 'LLMChain', 'library': 'langchain'}
+2025-09-30 16:59:26,098 - MCPClient - INFO - Calling LM Studio LLM
+2025-09-30 16:59:33,892 - MCPClient - ERROR - Error calling LM Studio LLM: Server disconnected without sending a response.
+2025-09-30 17:01:25,986 - MCPClient - INFO - Disconnected from MCP server
+2025-09-30 17:01:30,294 - MCPClient - INFO - Connected to MCP server
+2025-09-30 17:01:30,302 - MCPClient - INFO - Available tools: ['get_docs']
+2025-09-30 17:01:34,944 - MCPClient - INFO - Processing query: search for 'LLMChain' in LangChain documentation
+2025-09-30 17:01:34,944 - MCPClient - INFO - Calling LM Studio LLM
+2025-09-30 17:01:37,301 - MCPClient - ERROR - Error calling LM Studio LLM: All connection attempts failed
+2025-09-30 17:01:42,297 - MCPClient - INFO - Disconnected from MCP server
+2025-09-30 17:01:46,812 - MCPClient - INFO - Connected to MCP server
+2025-09-30 17:01:46,821 - MCPClient - INFO - Available tools: ['get_docs']
+2025-09-30 17:01:54,960 - MCPClient - INFO - Processing query: search for 'LLMChain' in LangChain documentation
+2025-09-30 17:01:54,961 - MCPClient - INFO - Calling LM Studio LLM
+2025-09-30 17:01:59,363 - MCPClient - INFO - LLM requested tool: get_docs with args {'query': 'LLMChain', 'library': 'langchain'}
+2025-09-30 17:05:33,502 - MCPClient - INFO - Disconnected from MCP server
+2025-09-30 17:05:37,919 - MCPClient - INFO - Connected to MCP server
+2025-09-30 17:05:37,935 - MCPClient - INFO - Available tools: ['get_docs']
+2025-09-30 17:06:06,030 - MCPClient - INFO - Processing query: search for 'LLMChain' in LangChain documentation
+2025-09-30 17:06:06,030 - MCPClient - INFO - Calling LM Studio LLM
+2025-09-30 17:06:10,466 - MCPClient - INFO - LLM requested tool: get_docs with args {'query': 'LLMChain', 'library': 'langchain'}
+2025-09-30 17:06:12,182 - MCPClient - INFO - Calling LM Studio LLM
+2025-09-30 17:09:38,709 - MCPClient - INFO - Disconnected from MCP server
+2025-09-30 17:09:42,866 - MCPClient - INFO - Connected to MCP server
+2025-09-30 17:09:42,874 - MCPClient - INFO - Available tools: ['get_docs']
+2025-09-30 17:09:49,628 - MCPClient - INFO - Processing query: search for 'LLMChain' in LangChain documentation
+2025-09-30 17:09:49,629 - MCPClient - INFO - Calling LM Studio LLM
+2025-09-30 17:09:53,932 - MCPClient - INFO - LLM requested tool: get_docs with args {'query': 'LLMChain', 'library': 'langchain'}
+2025-09-30 17:09:55,918 - MCPClient - INFO - Calling LM Studio LLM
+2025-09-30 17:16:52,103 - MCPClient - INFO - Disconnected from MCP server
+2025-09-30 17:16:56,275 - MCPClient - INFO - Connected to MCP server
+2025-09-30 17:16:56,283 - MCPClient - INFO - Available tools: ['get_docs']
+2025-09-30 17:17:02,598 - MCPClient - INFO - Processing query: search for 'LLMChain' in LangChain documentation
+2025-09-30 17:17:02,598 - MCPClient - INFO - Calling LM Studio LLM
+2025-09-30 17:17:06,943 - MCPClient - INFO - LLM requested tool: get_docs with args {'query': 'LLMChain', 'library': 'langchain'}
+2025-09-30 17:17:08,651 - MCPClient - INFO - Calling LM Studio LLM
+2025-09-30 17:21:15,229 - MCPClient - INFO - Disconnected from MCP server
+2025-09-30 17:21:19,401 - MCPClient - INFO - Connected to MCP server
+2025-09-30 17:21:19,412 - MCPClient - INFO - Available tools: ['get_docs']
+2025-09-30 17:21:23,830 - MCPClient - INFO - Processing query: search for 'LLMChain' in LangChain documentation
+2025-09-30 17:21:23,831 - MCPClient - INFO - Calling LM Studio LLM
+2025-09-30 17:21:28,145 - MCPClient - INFO - LLM requested tool: get_docs with args {'query': 'LLMChain', 'library': 'langchain'}
+2025-09-30 17:21:29,870 - MCPClient - INFO - Calling LM Studio LLM
+2025-09-30 17:25:35,156 - MCPClient - INFO - Disconnected from MCP server
+2025-09-30 17:25:39,690 - MCPClient - INFO - Connected to MCP server
+2025-09-30 17:25:39,699 - MCPClient - INFO - Available tools: ['get_docs']
+2025-09-30 17:25:45,576 - MCPClient - INFO - Processing query: search for 'LLMChain' in LangChain documentation
+2025-09-30 17:25:45,576 - MCPClient - INFO - Calling LM Studio LLM
+2025-09-30 17:25:49,590 - MCPClient - INFO - LLM requested tool: get_docs with args {'query': 'LLMChain', 'library': 'langchain'}
+2025-09-30 17:25:51,969 - MCPClient - INFO - Calling LM Studio LLM
+2025-09-30 17:27:09,843 - MCPClient - INFO - Processing query: search for 'LLMChain' in LangChain documentation
+2025-09-30 17:27:09,844 - MCPClient - INFO - Calling LM Studio LLM
+2025-09-30 17:28:17,736 - MCPClient - INFO - Processing query: search for 'LangChain' in LangChain documentation
+2025-09-30 17:28:17,737 - MCPClient - INFO - Calling LM Studio LLM
+2025-09-30 17:32:40,349 - MCPClient - INFO - Disconnected from MCP server
+2025-09-30 17:32:48,402 - MCPClient - INFO - Connected to MCP server
+2025-09-30 17:32:48,411 - MCPClient - INFO - Available tools: ['get_docs']
+2025-09-30 17:32:55,959 - MCPClient - INFO - Processing query: search for 'LangChain' in LangChain documentation
+2025-09-30 17:32:55,959 - MCPClient - INFO - Calling LM Studio LLM
+2025-09-30 17:33:01,747 - MCPClient - INFO - LLM requested tool: get_docs with args {'query': 'LangChain', 'library': 'langchain'}
+2025-09-30 17:33:03,713 - MCPClient - INFO - Calling LM Studio LLM
+2025-09-30 17:34:44,583 - MCPClient - INFO - Processing query: search for 'LangChain' in LangChain documentation
+
+
+2025-09-30 17:34:44,584 - MCPClient - INFO - Calling LM Studio LLM
+2025-09-30 17:35:35,559 - MCPClient - INFO - Processing query: search for 'LangChain' in LangChain documentation
+2025-09-30 17:35:35,560 - MCPClient - INFO - Calling LM Studio LLM
+2025-09-30 17:37:38,174 - MCPClient - INFO - Processing query: search for 'LangChain' in LangChain documentation
+
+
+2025-09-30 17:37:38,175 - MCPClient - INFO - Calling LM Studio LLM
+2025-09-30 17:48:10,691 - MCPClient - INFO - Disconnected from MCP server
+2025-09-30 18:09:13,557 - MCPClient - INFO - Connected to MCP server
+2025-09-30 18:09:13,567 - MCPClient - INFO - Available tools: ['get_docs']
+2025-09-30 18:10:09,105 - MCPClient - INFO - Processing query: search for 'LangChain' in LangChain documentation
+2025-09-30 18:10:09,105 - MCPClient - INFO - Calling LM Studio LLM
+2025-09-30 18:10:13,499 - MCPClient - INFO - LLM requested tool: get_docs with args {'query': 'LangChain', 'library': 'langchain'}
+2025-09-30 18:10:15,210 - MCPClient - INFO - Calling LM Studio LLM
+2025-09-30 18:11:25,476 - MCPClient - INFO - Disconnected from MCP server
+2025-09-30 18:11:29,779 - MCPClient - INFO - Connected to MCP server
+2025-09-30 18:11:29,787 - MCPClient - INFO - Available tools: ['get_docs']
+2025-09-30 18:11:51,265 - MCPClient - INFO - Processing query: search for 'LangChain' in LangChain documentation
+2025-09-30 18:11:51,265 - MCPClient - INFO - Calling LM Studio LLM
+2025-09-30 18:11:58,237 - MCPClient - INFO - LLM requested tool: get_docs with args {'query': 'LangChain', 'library': 'langchain'}
+2025-09-30 18:12:00,018 - MCPClient - INFO - Calling LM Studio LLM
+2025-09-30 18:13:26,529 - MCPClient - INFO - Disconnected from MCP server
+2025-09-30 20:08:11,109 - MCPClient - INFO - Connected to MCP server
+2025-09-30 20:08:11,135 - MCPClient - INFO - Available tools: ['get_docs']
+2025-09-30 20:08:30,640 - MCPClient - INFO - Processing query: search for 'LangChain' in LangChain documentation
+2025-09-30 20:08:30,641 - MCPClient - INFO - Calling LM Studio LLM
+2025-09-30 20:08:33,064 - MCPClient - ERROR - Error calling LM Studio LLM: All connection attempts failed
+2025-09-30 20:08:39,593 - MCPClient - INFO - Disconnected from MCP server
+2025-09-30 20:08:44,662 - MCPClient - INFO - Connected to MCP server
+2025-09-30 20:08:44,670 - MCPClient - INFO - Available tools: ['get_docs']
+2025-09-30 20:08:48,918 - MCPClient - INFO - Processing query: search for 'LangChain' in LangChain documentation
+2025-09-30 20:08:48,918 - MCPClient - INFO - Calling LM Studio LLM
+2025-09-30 20:08:51,306 - MCPClient - ERROR - Error calling LM Studio LLM: All connection attempts failed
+2025-09-30 20:09:37,606 - MCPClient - INFO - Disconnected from MCP server
+2025-09-30 20:09:42,266 - MCPClient - INFO - Connected to MCP server
+2025-09-30 20:09:42,275 - MCPClient - INFO - Available tools: ['get_docs']
+2025-09-30 20:09:49,154 - MCPClient - INFO - Processing query: search for 'LangChain' in LangChain documentation
+2025-09-30 20:09:49,154 - MCPClient - INFO - Calling LM Studio LLM
+2025-09-30 20:09:54,268 - MCPClient - INFO - LLM requested tool: get_docs with args {'query': 'LangChain', 'library': 'langchain'}
+2025-09-30 20:09:56,736 - MCPClient - INFO - Calling LM Studio LLM
+2025-09-30 20:10:13,859 - MCPClient - INFO - Processing query: search for 'LangChain' in LangChain documentation
+
+
+2025-09-30 20:10:13,859 - MCPClient - INFO - Calling LM Studio LLM
+2025-09-30 20:11:53,590 - MCPClient - INFO - Processing query: can you find gpt 5 documentation from openai
+2025-09-30 20:11:53,590 - MCPClient - INFO - Calling LM Studio LLM
+2025-09-30 20:12:32,588 - MCPClient - INFO - Processing query: I think there is gpt 5, please search the web
+2025-09-30 20:12:32,588 - MCPClient - INFO - Calling LM Studio LLM
+2025-09-30 20:14:39,394 - MCPClient - INFO - Processing query: please use your tool to check it
+2025-09-30 20:14:39,394 - MCPClient - INFO - Calling LM Studio LLM
+2025-09-30 20:15:10,077 - MCPClient - INFO - Disconnected from MCP server

@@ -1,0 +1,10 @@
+[
+  {
+    "role": "user",
+    "content": "search for 'LLMChain' in LangChain documentation"
+  },
+  {
+    "role": "assistant",
+    "content": "{ \"tool\": \"get_docs\", \"arguments\": { \"query\": \"LLMChain\", \"library\": \"langchain\" } }"
+  }
+]
