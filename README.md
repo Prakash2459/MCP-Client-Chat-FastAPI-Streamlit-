@@ -1,4 +1,4 @@
-MCP Client (FastAPI + Streamlit)
+# MCP Client Chat (FastAPI + Streamlit)
 
 ### Overview
 This project is a minimal but capable MCP (Model Context Protocol) client with:
