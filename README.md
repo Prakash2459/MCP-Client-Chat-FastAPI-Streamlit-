@@ -96,7 +96,7 @@ Make sure the backend is running at `http://localhost:8000` (default). You can c
   - `Settings.server_command`: default `"uv"`
   - `Settings.server_args`: default directory and `run main.py` for an example server; update to your MCP server command and args.
 
-You can also use environment variables via `.env` to override values exposed by `pydantic-settings`.
+Configuration is handled directly in the code files as shown above.
 
 ---
 

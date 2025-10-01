@@ -6,12 +6,9 @@ import json
 from datetime import datetime
 from mcp import ClientSession, StdioServerParameters
 from mcp.client.stdio import stdio_client
-from dotenv import load_dotenv
 import httpx
 import re
 from utils.logger import logger
-
-load_dotenv()
 
 
 class MCPClient:
